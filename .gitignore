@@ -1,0 +1,11 @@
+/_pycache_
+__pycache__/
+/.venv
+env/
+venv/
+/dataset
+dataset/
+/.gradio
+checkgpu.py 
+identifydogcat_convolutional_neural_network.py
+predict.py
